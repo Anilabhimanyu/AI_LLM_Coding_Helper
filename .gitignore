@@ -1,0 +1,9 @@
+.env
+app/
+venv/
+.vscode/
+.idea/
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
